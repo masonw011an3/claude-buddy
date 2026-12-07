@@ -7,7 +7,9 @@ A desk status light for [Claude Code](https://claude.com/claude-code), I use cla
 - **16x2 LCD**: a little pixel version of the Claude mascot that types while Claude works, cheers when a task finishes, knocks on the glass when it needs me, and naps when things are quiet
 - **Button**: tap to poke him (he reacts in different ways), hold to see stats, just for fun.
 
-<!-- Add a photo or GIF here: drag it into the GitHub editor and it will create the link for you -->
+<img width="4032" height="3024" alt="IMG_9186" src="https://github.com/user-attachments/assets/357164d5-31ff-46b2-b1f5-7bb90ae01117" />
+<img width="4032" height="3024" alt="IMG_9187" src="https://github.com/user-attachments/assets/12b99465-a90b-4131-b3c0-8cf607437fe4" />
+
 
 ## Parts
 
